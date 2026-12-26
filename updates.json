@@ -1,6 +1,13 @@
 {
-  "version": "0.1.4",
-  "tag_name": "v0.1.4",
-  "name": "Fetchr v0.1.4",
-  "html_url": "https://github.com/FetchrApp/FetchrApp/releases"
+  "version": "0.1.7",
+  "tag_name": "v0.1.7",
+  "name": "Fetchr v0.1.7",
+  "body": "Release v0.1.7\n\n### \ud83d\udce6 Packaged Artifacts & Checksums\n| Package | Size | SHA-256 (prefix) |\n| --- | ---: | --- |\n| `Fetchr-0.1.7-fetchr.apk` | 66.7 MB | `5a70adbaffa9e9ff\u2026` |\n| `Fetchr-0.1.7-linux-x64.tar.gz` | 50.6 MB | `53330099b1df35ff\u2026` |\n| `Fetchr-0.1.7-windows-x64.zip` | 48.4 MB | `8850cf9bbd3f9ed0\u2026` |\n\n_Full checksums are attached in `SHA256SUMS.txt`._\n",
+  "html_url": "https://github.com/FetchrApp/FetchrApp/releases/tag/v0.1.7",
+  "download_url": "https://github.com/FetchrApp/FetchrApp/releases/download/v0.1.7/Fetchr-0.1.7-windows-x64.zip",
+  "windows_url": "https://github.com/FetchrApp/FetchrApp/releases/download/v0.1.7/Fetchr-0.1.7-windows-x64.zip",
+  "android_url": "https://github.com/FetchrApp/FetchrApp/releases/download/v0.1.7/Fetchr-0.1.7-fetchr.apk",
+  "macos_url": null,
+  "linux_url": "https://github.com/FetchrApp/FetchrApp/releases/download/v0.1.7/Fetchr-0.1.7-linux-x64.tar.gz",
+  "published_at": "2026-12-26T11:34:41.553756+00:00"
 }
