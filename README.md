@@ -27,7 +27,7 @@ Grab the latest release for your platform from the **[Releases](https://github.c
 | **macOS** | `Fetchr-*-macos.zip` | macOS 12+ |
 | **Linux** | `Fetchr-*-linux-x64.tar.gz` | x86_64 |
 
-Current latest version: **v0.1.4**
+Current latest version: **v0.1.6**
 
 ---
 
